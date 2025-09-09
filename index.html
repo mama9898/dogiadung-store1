@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tên Cửa Hàng — Đồ Gia Dụng chất lượng</title>
+  <meta name="description" content="Cửa hàng đồ gia dụng Tên Cửa Hàng — cung cấp các sản phẩm nhà bếp, phòng khách, phòng ngủ với giá tốt và dịch vụ tận tâm. Địa chỉ: [ĐIỀN ĐỊA CHỈ CỦA BẠN]." />
+  <meta name="keywords" content="đồ gia dụng, thiết bị nhà bếp, Tên Cửa Hàng, mua đồ gia dụng, [tỉnh/thành]" />
+  <meta name="author" content="Tên Cửa Hàng" />
+
+  <!-- Open Graph (Facebook/Link previews) -->
+  <meta property="og:title" content="Tên Cửa Hàng — Đồ Gia Dụng chất lượng" />
+  <meta property="og:description" content="Sản phẩm gia dụng đa dạng: bếp, đồ nhà tắm, đồ phòng khách. Địa chỉ: [ĐIỀN ĐỊA CHỈ]." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourshop.example" />
+  <meta property="og:image" content="https://yourshop.example/og-image.jpg" />
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tailwind CDN (for quick prototyping) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Structured data (JSON-LD) for local business -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Store",
+    "name":"Tên Cửa Hàng",
+    "description":"Cung cấp đồ gia dụng chất lượng: bếp, phòng khách, phòng ngủ, nhà tắm.",
+    "url":"https://yourshop.example",
+    "telephone":"[SỐ ĐIỆN THOẠI]",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"[ĐIỀN ĐỊA CHỈ CỦA BẠN]",
+      "addressLocality":"[Quận/Huyện]",
+      "addressRegion":"[Tỉnh/Thành phố]",
+      "postalCode":"[MÃ BƯU CHÍNH]"
+    },
+    "geo": {
+      "@type":"GeoCoordinates",
+      "latitude": "0.0",
+      "longitude": "0.0"
+    },
+    "openingHours":"Mo-Su 09:00-21:00"
+  }
+  </script>
+
+  <style>
+    /* Small custom styles */
+    .product-card img { height: 220px; object-fit: cover; }
+  </style>
+</head>
+<body class="antialiased text-gray-800">
+
+  <!-- NAV -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <!-- placeholder logo -->
+        <div class="h-10 w-10 bg-indigo-600 text-white flex items-center justify-center rounded">TG</div>
+        <div>
+          <h1 class="text-lg font-semibold">Tên Cửa Hàng</h1>
+          <p class="text-xs text-gray-500">Slogan ngắn gọn, dễ nhớ</p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex gap-6 items-center">
+        <a href="#home" class="hover:text-indigo-600">Trang chủ</a>
+        <a href="#products" class="hover:text-indigo-600">Sản phẩm</a>
+        <a href="#about" class="hover:text-indigo-600">Giới thiệu</a>
+        <a href="#contact" class="hover:text-indigo-600">Liên hệ</a>
+      </nav>
+
+      <div class="md:hidden">
+        <button id="btnMenu" aria-label="open menu" class="p-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round"
+               stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden px-4 pb-4">
+      <a href="#home" class="block py-2">Trang chủ</a>
+      <a href="#products" class="block py-2">Sản phẩm</a>
+      <a href="#about" class="block py-2">Giới thiệu</a>
+      <a href="#contact" class="block py-2">Liên hệ</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="bg-gradient-to-b from-white to-gray-50">
+    <section class="container mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Chất lượng & Giá tốt — Cho ngôi nhà tiện nghi</h2>
+        <p class="text-gray-700 mb-6">Tên Cửa Hàng cung cấp đồ gia dụng từ thiết bị bếp, dụng cụ nhà tắm đến đồ nội thất nhỏ. Dịch vụ bảo hành và giao hàng tận nơi.</p>
+        <div class="flex gap-3">
+          <a href="#products" class="px-5 py-3 bg-indigo-600 text-white rounded hover:bg-indigo-700">Xem sản phẩm</a>
+          <a href="#contact" class="px-5 py-3 border rounded hover:bg-gray-100">Liên hệ ngay</a>
+        </div>
+
+        <div class="mt-6 text-sm text-gray-600">
+          <div><strong>Địa chỉ:</strong> <span id="shopAddress">[ĐIỀN ĐỊA CHỈ CỦA BẠN]</span></div>
+          <div><strong>Hotline:</strong> <a href="tel:[SỐ ĐIỆN THOẠI]" class="text-indigo-600">[SỐ ĐIỆN THOẠI]</a></div>
+        </div>
+      </div>
+
+      <div>
+        <!-- hero image placeholder -->
+        <div class="rounded-lg overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1581578017423-5d7a6e2a0f7b?q=80&w=1400&auto=format&fit=crop&sat=-100"
+               alt="Đồ gia dụng" class="w-full h-80 object-cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="container mx-auto px-4 py-12">
+      <div class="flex items-center justify-between mb-6">
+        <h3 class="text-2xl font-semibold">Sản phẩm nổi bật</h3>
+        <div class="flex gap-3 items-center">
+          <select id="categoryFilter" class="border rounded px-3 py-2">
+            <option value="all">Tất cả danh mục</option>
+            <option value="kitchen">Nhà bếp</option>
+            <option value="living">Phòng khách</option>
+            <option value="bed">Phòng ngủ</option>
+            <option value="bath">Nhà tắm</option>
+          </select>
+          <input id="searchInput" type="search" placeholder="Tìm sản phẩm..." class="border rounded px-3 py-2" />
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- JS will inject product cards here -->
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="#contact" class="px-6 py-3 border rounded hover:bg-gray-100">Yêu cầu báo giá / hỏi thêm</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white border-t">
+      <div class="container mx-auto px-4 py-12 grid md:grid-cols-2 gap-8">
+        <div>
+          <h4 class="text-2xl font-semibold mb-4">Về chúng tôi</h4>
+          <p class="text-gray-700 mb-4">[Đoạn mô tả về cửa hàng: lịch sử, giá trị, cam kết dịch vụ — thay phần này bằng nội dung thật của bạn.]</p>
+          <ul class="list-disc ml-5 text-gray-700">
+            <li>Bảo hành chính hãng / hỗ trợ sau bán hàng</li>
+            <li>Giao hàng nội thành nhanh chóng</li>
+            <li>Tư vấn lắp đặt miễn phí cho một số sản phẩm</li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-lg font-medium mb-3">Bản đồ</h5>
+          <!-- Replace the src with your actual Google Maps embed link -->
+          <iframe class="w-full h-64 rounded" loading="lazy"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537363153162!3d-37.81627974202171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f4f4f4f4%3A0x9e6a1e6d1c6a1e6a!2sSample%20Place!5e0!3m2!1sen!2sau!4v1600000000000!5m2!1sen!2sau"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container mx-auto px-4 py-12">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h4 class="text-2xl font-semibold mb-4">Liên hệ</h4>
+          <p class="text-gray-700 mb-4">Bạn có thể gọi trực tiếp hoặc gửi tin nhắn cho chúng tôi qua form bên cạnh.</p>
+          <ul class="text-gray-700">
+            <li><strong>Địa chỉ:</strong> <span id="shopAddress2">[ĐIỀN ĐỊA CHỈ CỦA BẠN]</span></li>
